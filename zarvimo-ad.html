@@ -8,6 +8,25 @@
 <style>html,body{margin:0;background:transparent}</style>
 </head>
 <body>
+<!-- Monetag Vignette tag -->
 <script>(function(s){s.dataset.zone='12364944',s.src='https://n6wxm.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+
+<!-- Tells the Zarvimo app whether an ad really appeared (does nothing in a normal browser) -->
+<script>
+(function () {
+  var t0 = Date.now(), done = false;
+  function report(shown) {
+    if (done) return;
+    done = true;
+    try {
+      if (window.ZarvimoAd) { shown ? window.ZarvimoAd.onShown() : window.ZarvimoAd.onEmpty(); }
+    } catch (e) {}
+  }
+  var iv = setInterval(function () {
+    if (document.querySelector('div,iframe')) { clearInterval(iv); report(true); }
+    else if (Date.now() - t0 > 5000) { clearInterval(iv); report(false); }
+  }, 300);
+})();
+</script>
 </body>
 </html>

@@ -28,6 +28,21 @@
   <!-- Extra -->
   <meta name="author" content="Zafar Hussain Leekhi">
   <link rel="sitemap" type="application/xml" href="https://leekhiplus.github.io/sitemap.xml">
+<style>
+  /* 3D cover-flow screenshots */
+  .zv-row{position:relative;display:flex;gap:6px;align-items:center;overflow-x:auto;padding:26px 12vw 44px;perspective:1100px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .zv-row::-webkit-scrollbar{display:none}
+  .zv-row img{height:420px;width:auto;max-width:none;flex:0 0 auto;scroll-snap-align:center;
+    border:5px solid #1b2236;border-radius:30px;background:#0a0f1e;
+    box-shadow:0 22px 40px rgba(0,0,0,.55),0 0 0 1px rgba(120,150,255,.25),0 0 34px rgba(60,110,255,.22);
+    transform:rotateY(-24deg);transition:transform .18s ease-out,opacity .18s ease-out;will-change:transform;
+    -webkit-box-reflect:below 4px linear-gradient(transparent 82%,rgba(255,255,255,.16))}
+  .zv-row.wide img{height:240px;border-radius:20px;border-width:4px}
+  .zv-cap{margin:18px 0 0;opacity:.75;font-size:.95rem}
+  .zv-note{margin-top:6px;opacity:.6;font-size:.85rem}
+  @media(max-width:600px){.zv-row img{height:340px}.zv-row.wide img{height:170px}.zv-row{padding-inline:18vw}}
+  @media(prefers-reduced-motion:reduce){.zv-row img{transition:none}}
+</style>
 </head><body>
 <header class="top"><div class="wrap">
 <a class="brand" href="index.html"><img src="icon.png" alt="">Leekhi Plus Apps</a>
@@ -52,9 +67,23 @@
 <div class="grid"><div class="card"><div class="bar"></div><h3>Plays almost anything</h3><p>Local videos and music, network streams, HLS (.m3u8) links and M3U playlists. YouTube links open in YouTube's official embedded player.</p></div><div class="card"><div class="bar"></div><h3>Smooth gestures</h3><p>Swipe to change brightness, volume and seek. Pinch to zoom, double-tap to skip, long-press for 2x speed.</p></div><div class="card"><div class="bar"></div><h3>Speed up to 8x</h3><p>Choose 0.5x, 0.75x, 1x, 1.25x, 1.5x, 1.75x, 2x, 4x, 6x or 8x.</p></div><div class="card"><div class="bar"></div><h3>Volume boost</h3><p>Raise the volume up to 200% when a video is too quiet.</p></div><div class="card"><div class="bar"></div><h3>Decoder options</h3><p>HW, HW+ and SW decoders, with extra audio decoders for formats the phone cannot play.</p></div><div class="card"><div class="bar"></div><h3>Subtitles and audio tracks</h3><p>Pick the subtitle and audio track you want while watching.</p></div><div class="card"><div class="bar"></div><h3>Picture-in-picture and display</h3><p>Picture-in-picture, rotation, aspect ratio, mirror and flip, and display enhancement for richer colours.</p></div><div class="card"><div class="bar"></div><h3>Music library</h3><p>Browse your music by Album, Artist, Track, Folder and Playlist.</p></div><div class="card"><div class="bar"></div><h3>Shorts mode</h3><p>Scroll short vertical clips quickly.</p></div><div class="card"><div class="bar"></div><h3>Favourites and history</h3><p>Playlists, favourites, watch history and resume from where you stopped.</p></div><div class="card"><div class="bar"></div><h3>Sleep timer and child lock</h3><p>Fall asleep to music, and lock the controls for children.</p></div><div class="card"><div class="bar"></div><h3>Light and fast</h3><p>About 17 MB. Works on Android 7.0 and newer.</p></div></div>
 </div></section>
 
-<section><div class="wrap">
+<section id="screenshots"><div class="wrap">
 <h2>Screenshots</h2>
-<div class="shots"><img src="zarvimo-shot1.jpg" alt="Zarvimo screenshot 1" loading="lazy" onerror="this.remove()"><img src="zarvimo-shot2.jpg" alt="Zarvimo screenshot 2" loading="lazy" onerror="this.remove()"><img src="zarvimo-shot3.jpg" alt="Zarvimo screenshot 3" loading="lazy" onerror="this.remove()"><img src="zarvimo-shot4.jpg" alt="Zarvimo screenshot 4" loading="lazy" onerror="this.remove()"><img src="zarvimo-shot5.jpg" alt="Zarvimo screenshot 5" loading="lazy" onerror="this.remove()"><img src="zarvimo-shot6.jpg" alt="Zarvimo screenshot 6" loading="lazy" onerror="this.remove()"></div>
+<p class="zv-cap">Phone</p>
+<div class="zv-row">
+<img src="images/screens/zarvimo-library-grid.jpg" alt="Zarvimo video library in grid view" loading="lazy" width="841" height="1920">
+<img src="images/screens/zarvimo-library-list.jpg" alt="Zarvimo video library in list view" loading="lazy" width="841" height="1920">
+<img src="images/screens/zarvimo-shorts.jpg" alt="Zarvimo Shorts vertical feed" loading="lazy" width="841" height="1920">
+<img src="images/screens/zarvimo-folders-grid.jpg" alt="Zarvimo folders in grid view" loading="lazy" width="840" height="1920">
+<img src="images/screens/zarvimo-folders-list.jpg" alt="Zarvimo folders in list view" loading="lazy" width="840" height="1920">
+</div>
+<p class="zv-cap">Tablet and landscape</p>
+<div class="zv-row wide">
+<img src="images/screens/zarvimo-landscape-library.jpg" alt="Zarvimo landscape library with sidebar" loading="lazy" width="1920" height="843">
+<img src="images/screens/zarvimo-landscape-folders-grid.jpg" alt="Zarvimo landscape folders in grid view" loading="lazy" width="1920" height="841">
+<img src="images/screens/zarvimo-landscape-folders-list.jpg" alt="Zarvimo landscape folders in list view" loading="lazy" width="1920" height="841">
+</div>
+<p class="zv-note">Screenshots show sample videos and folder names for illustration. Your own library appears in the app.</p>
 </div></section>
 
 <section><div class="wrap">
@@ -68,7 +97,7 @@
 
 <section><div class="wrap">
 <h2>Questions</h2>
-<details><summary>Is Zarvimo free?</summary><p>Yes. It is free and supported by ads. You are asked about ad personalisation when you first open the app and can change it in Settings.</p></details>
+<details><summary>Is Zarvimo free?</summary><p>Yes. It is free and supported by ads from Google AdMob and Start.io. You are asked about ad personalisation when you first open the app and can change it in Settings.</p></details>
 <details><summary>What does the app need access to?</summary><p>Only your videos and music (read-only) so it can play them, and the internet for network streams and ads. It does not use your camera, microphone, contacts or precise location. See the <a href="zarvimo-privacy.html">Privacy Policy</a>.</p></details>
 <details><summary>Can it play YouTube links?</summary><p>Yes. YouTube links open in YouTube's official embedded player inside the app. Some videos cannot be embedded by their owners.</p></details>
 <details><summary>Does it provide videos or channels?</summary><p>No. Zarvimo is a player. You choose the files and links you open and are responsible for having the right to use them.</p></details>
@@ -79,4 +108,35 @@
 <a href="index.html">Home</a><a href="zarvimo.html">Zarvimo</a><a href="zarvimo-privacy.html">Privacy Policy</a><a href="zarvimo-terms.html">Terms</a><a href="mailto:mezafar08@gmail.com">Contact</a>
 <p>&copy; 2026 Zafar Hussain Leekhi. All rights reserved.</p>
 </div></footer>
+<script>
+(function(){
+  var rows=[].slice.call(document.querySelectorAll('.zv-row'));
+  rows.forEach(function(row){
+    var imgs=[].slice.call(row.querySelectorAll('img')),ticking=false;
+    function update(){
+      ticking=false;
+      var half=row.clientWidth/2;
+      imgs.forEach(function(im){
+        var d=((im.offsetLeft+im.offsetWidth/2)-row.scrollLeft-half)/half;
+        var c=Math.max(-1,Math.min(1,d)),a=Math.abs(c);
+        im.style.transform='translateZ('+(-a*90)+'px) rotateY('+(-c*42)+'deg) scale('+(1-a*.12)+')';
+        im.style.opacity=1-a*.4;
+      });
+    }
+    function req(){if(!ticking){ticking=true;requestAnimationFrame(update);}}
+    row.addEventListener('scroll',req,{passive:true});
+    window.addEventListener('resize',req);
+    function centre(){
+      var m=imgs[Math.floor(imgs.length/2)];
+      if(m)row.scrollLeft=m.offsetLeft+m.offsetWidth/2-row.clientWidth/2;
+      update();
+    }
+    var left=imgs.length;
+    imgs.forEach(function(im){
+      if(im.complete){left--;}else{im.addEventListener('load',function(){if(--left===0)centre();});}
+    });
+    if(left<=0)centre();else update();
+  });
+})();
+</script>
 </body></html>

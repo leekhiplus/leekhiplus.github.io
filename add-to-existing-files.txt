@@ -1,0 +1,10 @@
+1) sitemap.xml  – add these two blocks before </urlset>:
+
+  <url><loc>https://leekhiplus.github.io/mathsuperhero.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://leekhiplus.github.io/mathsuperhero-privacy.html</loc><lastmod>2026-12-19</lastmod></url>
+
+2) app-ads.txt – add this line at the end (keep your existing lines):
+
+  google.com, pub-1321075144561539, DIRECT, f08c47fec0942fa0
+
+3) mathsuperhero.html – replace APKPURE_LINK with your APKPure page link once the app is live.
